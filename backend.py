@@ -10,12 +10,12 @@ from groq import Groq
 DB_CONFIG = {
     "host": "localhost",
     "user": "root",
-    "password": "ayaan123",
+    "password": "",
     "database": "narrative_hunter"
 }
 
 # 🔑 Groq Key
-GROQ_KEY = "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"
+GROQ_KEY = ""
 groq_client = Groq(api_key=GROQ_KEY)
 
 # Vector Search Setup
@@ -159,4 +159,5 @@ def process_text(new_text, session_id):
         }
     except Exception as e:
         print(f"Processing Error: {e}")
+
         return None
