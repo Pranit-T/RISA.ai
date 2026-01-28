@@ -1,7 +1,5 @@
 # 🧠 RISA.ai (Raw Input Structured Agent)
 
-![RISA Dashboard](path/to/your/screenshot.png) **
-
 **RISA.ai** is an autonomous intelligence agent designed to filter signal from noise. It ingests raw text streams, uses vector embeddings to cluster related concepts, and utilizes Large Language Models (LLMs) to categorize and name emerging narratives in real-time.
 
 Built with a **FastAPI** backend and a **React** frontend, RISA features a high-fidelity "Glassmorphism" UI that visualizes the AI's decision-making process live.
